@@ -13,8 +13,8 @@ importers:
   .:
     dependencies:
       '@distube/ytdl-core':
-        specifier: ^5.2.1
-        version: 5.2.1
+        specifier: ^5.2.2
+        version: 5.2.2
       express:
         specifier: ^5.3.0
         version: 5.3.0
@@ -75,8 +75,8 @@ packages:
     resolution: {integrity: sha512-OoKoR0f76dCY666JlcbhmVTs2drYj1GUXZTYTcbUgJjh9Nv41aFfZ21bPQTERm5+L5cBDo466NltB2lplS5GBw==}
     engines: {node: '>=20.19.0'}
 
-  '@distube/ytdl-core@5.2.1':
-    resolution: {integrity: sha512-RE2xiQQVd9MoMIAGJ1sqphXrJmB6+xSfZcQR91qSVE+R0ew/inGtXtmI19ZFp0e70B4IRKlKwdx4oDXVppun8w==}
+  '@distube/ytdl-core@5.2.2':
+    resolution: {integrity: sha512-fSd19f9r9X9JslTaso8RkAeKRBwBda1ODq0Lqn5T3xP3g6jGGOmsHj6LE6DNCRlpJWwtOKodAZnhUqnSCYQPEg==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   '@exodus/bytes@1.16.0':
@@ -434,6 +434,7 @@ packages:
 
   tldts-core@7.4.20:
     resolution: {integrity: sha512-C630TWXZCZmLq0F2bW4QqwnaaxCQ/svpAqvJwnC4JvgEM5ohhBnGsEzTLSOXcN+xjz+kEaHS5uoWIw2klnqd0A==}
+    deprecated: Partial release, see https://github.com/remusao/tldts/issues/2735. Use >=7.4.22.
 
   tldts@7.4.19:
     resolution: {integrity: sha512-48dH6aSpQnpbzDUc4vIQZ1VjB8tkK+e8c1yx05/SZK+rkssgjEOlxDd/yU8/a4vGYQ9vRgJr9dwMq9TJ0b3X2Q==}
@@ -556,7 +557,7 @@ snapshots:
 
   '@csstools/css-tokenizer@4.0.2': {}
 
-  '@distube/ytdl-core@5.2.1':
+  '@distube/ytdl-core@5.2.2':
     dependencies:
       bgutils-js: 4.0.3
       googlevideo: 5.0.1
