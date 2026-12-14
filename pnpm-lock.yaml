@@ -13,8 +13,8 @@ importers:
   .:
     dependencies:
       '@distube/ytdl-core':
-        specifier: ^5.2.2
-        version: 5.2.2
+        specifier: ^5.2.3
+        version: 5.2.3
       express:
         specifier: ^5.3.0
         version: 5.3.0
@@ -75,8 +75,8 @@ packages:
     resolution: {integrity: sha512-OoKoR0f76dCY666JlcbhmVTs2drYj1GUXZTYTcbUgJjh9Nv41aFfZ21bPQTERm5+L5cBDo466NltB2lplS5GBw==}
     engines: {node: '>=20.19.0'}
 
-  '@distube/ytdl-core@5.2.2':
-    resolution: {integrity: sha512-fSd19f9r9X9JslTaso8RkAeKRBwBda1ODq0Lqn5T3xP3g6jGGOmsHj6LE6DNCRlpJWwtOKodAZnhUqnSCYQPEg==}
+  '@distube/ytdl-core@5.2.3':
+    resolution: {integrity: sha512-DG63xAwYcJhTpxzgATfybPJMsy+UD86rvb1j/adTUMn4JLdpNr+0ymQv2zHTiIX0x8p+gSJ3UouricjLsqElvQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   '@exodus/bytes@1.16.0':
@@ -557,7 +557,7 @@ snapshots:
 
   '@csstools/css-tokenizer@4.0.2': {}
 
-  '@distube/ytdl-core@5.2.2':
+  '@distube/ytdl-core@5.2.3':
     dependencies:
       bgutils-js: 4.0.3
       googlevideo: 5.0.1
